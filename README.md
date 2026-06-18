@@ -1,7 +1,7 @@
-# ERPNext Whitelabel
+# ERPNext Whitelabel and Company Login (Before Login Company Selection)
 
 This app has the following features:
-
+- Before Login Company Selection
 - Change App logo
 - Change Favicon
 - Change Splash Image
@@ -14,26 +14,6 @@ This app has the following features:
 - Manage Navbar Background color from Whitelabel setting
 - Manage Custom Navbar Title and CSS for title from Whitelabel setting
 - Change Login Page Title from Whitelabel Setting Page (https://github.com/bhavesh95863/whitelabel/issues/7)
-
-
-
-Whitelabel Setting Page
-![image](https://user-images.githubusercontent.com/34086262/115605632-5e28ed00-a300-11eb-986d-5114ef128de3.png)
-
-Custom Navbar Title
-![image](https://user-images.githubusercontent.com/34086262/115721516-bc56de00-a39b-11eb-94b3-787b0481fb60.png)
-
-Below are important settings in the Whitelabel setting page:
-
-1. Ignore Onboard Whitelabel:
-   - If this setting value is true, then this app will not whitelabel onboarding steps and onboarding modules.
-
-2. Show help menu:
-   - By default, this app hides the help menu. This setting shows the help menu if the value of this setting is true.
-
-3. Disable New Update Popup:
-   - If this setting value is true, then it will disable the new updates popup.
-
 
 ## Installation Steps:
 
