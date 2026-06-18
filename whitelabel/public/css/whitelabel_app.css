@@ -1,0 +1,117 @@
+li.dropdown.dropdown.dropdown-help.dropdown-mobile {
+	display: none!important;
+}
+
+/* =====================================================================
+   v16-LOOK THEME  (added 2026-05-31)
+   Pure visual overlay on v15 — no framework change.
+   To REVERT: restore whitelabel_app.css.bak (see deploy notes).
+   NOTE: brand/primary color intentionally left untouched.
+   ===================================================================== */
+:root {
+	/* --- rounder corners, the most recognisable v16 trait --- */
+	--border-radius-sm: 6px;
+	--border-radius: 8px;
+	--border-radius-md: 10px;
+	--border-radius-lg: 14px;
+	--border-radius-full: 999px;
+
+	/* --- softer, lighter surfaces --- */
+	--bg-color: #f4f5f7;
+	--fg-color: #ffffff;
+	--card-bg: #ffffff;
+	--subtle-fg: #f4f5f7;
+	--border-color: #ececf0;
+	--gray-100: #f4f5f7;
+	--gray-200: #ececf0;
+	--gray-300: #e3e5ea;
+
+	--shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.04);
+	--shadow-base: 0 2px 6px rgba(17, 24, 39, 0.06);
+}
+
+/* --- typography: v16 leans on Inter (already bundled in v15) --- */
+body, .navbar, .btn, .form-control, .page-title, input, select, textarea {
+	font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* --- navbar: flat, single hairline border, no heavy shadow --- */
+.navbar {
+	background: var(--fg-color) !important;
+	border-bottom: 1px solid var(--border-color) !important;
+	box-shadow: none !important;
+}
+
+/* --- page head: cleaner sticky bar --- */
+.page-head {
+	box-shadow: none !important;
+	border-bottom: 1px solid var(--border-color);
+	background: var(--fg-color);
+}
+
+/* --- left sidebar / workspace nav: soft bg + pill highlight --- */
+.layout-side-section,
+.desk-sidebar,
+.standard-sidebar {
+	background: var(--bg-color);
+}
+.desk-sidebar .standard-sidebar-item,
+.sidebar-item-container .desk-sidebar-item {
+	border-radius: var(--border-radius-md);
+	margin: 1px 6px;
+	padding: 6px 10px;
+}
+.desk-sidebar .standard-sidebar-item.selected,
+.sidebar-item-container .desk-sidebar-item.selected,
+.standard-sidebar-item.selected {
+	background: var(--subtle-accent, #eef0f8) !important;
+	border-radius: var(--border-radius-md) !important;
+	font-weight: 600;
+}
+
+/* --- cards / widgets / sections: rounder + subtle shadow --- */
+.widget,
+.frappe-card,
+.form-section,
+.form-dashboard-section,
+.dashboard-section,
+.page-card,
+.number-widget-box,
+.shortcut-widget-box,
+.links-widget-box,
+.onboarding-widget-box {
+	border-radius: var(--border-radius-lg) !important;
+	border: 1px solid var(--border-color) !important;
+	box-shadow: var(--shadow-sm) !important;
+}
+
+/* --- buttons: rounder, lighter --- */
+.btn {
+	border-radius: var(--border-radius-md) !important;
+}
+.btn-default {
+	background-color: var(--fg-color);
+	border: 1px solid var(--border-color);
+}
+
+/* --- inputs: rounder, soft border --- */
+.form-control,
+input.input-with-feedback,
+.input-with-feedback,
+.like-disabled-input {
+	border-radius: var(--border-radius) !important;
+	border-color: var(--border-color) !important;
+}
+
+/* --- list view rows: a touch more breathing room --- */
+.list-row {
+	border-radius: var(--border-radius);
+}
+
+/* --- modals / dropdowns: rounder --- */
+.modal-content,
+.dropdown-menu {
+	border-radius: var(--border-radius-lg) !important;
+	border: 1px solid var(--border-color) !important;
+	box-shadow: var(--shadow-base) !important;
+}
